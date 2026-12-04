@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-03T05:57:20.277584",
+  "last_updated": "2026-12-04T06:37:35.567559",
   "history": [
+    {
+      "source": "nasdaq",
+      "title": "Research Alliance Corp V (RACV)",
+      "url": "https://www.nasdaq.com/market-activity/ipos",
+      "first_seen": "2026-12-04"
+    },
     {
       "source": "nasdaq",
       "title": "Football Manager SPAC Inc. (FBLLU)",
