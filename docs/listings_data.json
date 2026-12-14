@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-13T20:40:08.365508",
+  "last_updated": "2026-12-14T23:59:43.870120",
   "history": [
+    {
+      "source": "nasdaq",
+      "title": "Kartoon Studios Acquisition Corp (KACQU)",
+      "url": "https://www.nasdaq.com/market-activity/ipos",
+      "first_seen": "2026-12-14"
+    },
     {
       "source": "nasdaq",
       "title": "Research Alliance Corp V (RACV)",
