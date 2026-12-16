@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-16T01:46:13.893191",
+  "last_updated": "2026-12-16T16:30:44.351384",
   "history": [
+    {
+      "source": "nasdaq",
+      "title": "LIS Technologies Inc (LIS)",
+      "url": "https://www.nasdaq.com/market-activity/ipos",
+      "first_seen": "2026-12-16"
+    },
     {
       "source": "nasdaq",
       "title": "Kartoon Studios Acquisition Corp (KACQU)",
